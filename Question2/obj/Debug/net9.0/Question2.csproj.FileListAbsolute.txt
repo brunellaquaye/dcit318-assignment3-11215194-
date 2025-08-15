@@ -1,0 +1,15 @@
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.AssemblyInfoInputs.cache
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.AssemblyInfo.cs
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.csproj.CoreCompileInputs.cache
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.sourcelink.json
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/bin/Debug/net9.0/Question2
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/bin/Debug/net9.0/Question2.deps.json
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/bin/Debug/net9.0/Question2.runtimeconfig.json
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/bin/Debug/net9.0/Question2.dll
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/bin/Debug/net9.0/Question2.pdb
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.dll
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/refint/Question2.dll
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.pdb
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/Question2.genruntimeconfig.cache
+/Users/brunellaquaye/Documents/dcit318-assignment3-11215194-/Question2/obj/Debug/net9.0/ref/Question2.dll
