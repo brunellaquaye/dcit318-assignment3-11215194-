@@ -34,7 +34,7 @@ public class Repository<T>
     }
 }
 
-// ==================== Patient Model ====================
+// Patient Model ====================
 public class Patient
 {
     public int Id { get; }
@@ -56,7 +56,7 @@ public class Patient
     }
 }
 
-// ==================== Prescription Model ====================
+// Prescription Model ====================
 public class Prescription
 {
     public int Id { get; }
@@ -78,7 +78,7 @@ public class Prescription
     }
 }
 
-// ==================== Health System App ====================
+// Health System App 
 public class HealthSystemApp
 {
     private Repository<Patient> _patientRepo = new Repository<Patient>();
